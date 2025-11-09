@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .note{
+           
+        background-color: rgb(242, 244, 247);
+        font-family: 'Times New Roman', Times, serif;
+        object-fit: cover;
+        width: 100%;
+        flex-grow: 0;
+        flex-shrink: 1;
+      
+
+        }
+        /* @media screen {max-width: 767px}; */
+            
+       
+        nav{
+            background-color: black;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        nav ul{
+            display: flex;
+            list-style: none;
+        }
+        li{
+            margin-left: 10px;
+        }
+        a{
+            text-decoration: none;
+            color: white;
+            font-size: 30px;
+            padding: 8px;
+        }
+        header{
+           background-color: green;
+           font-size: 20px;
+           text-align: center;
+           height: 200px;
+           color: white;
+
+        }
+        /* img{
+            width: 300px;
+            height: 250px;
+        } */
+         @media all {max-width: 764px;}
+            
+       
+        .parent{
+            /* width: 1em; */
+            object-fit: cover;
+          display: flex;
+          justify-content:space-evenly;
+          flex-shrink: 0;
+          /* flex-wrap: wrap; */
+          padding: 5px;
+
+        }
+        .tour{
+            flex-shrink: 1;
+            flex-grow: 0;
+            /* display: flex; */
+        }
+        footer{
+            padding: 8px;
+            background-color: black;
+            color: white;
+            text-align: center;
+            font-size: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="note">
+   
+    <header>
+         <h5 style="background-color: yellow; height: 60px; text-align: center; font-size: 30px; color: black;"> Resize the browser window to see the responsive effect</h5>
+         <h1> Explore the World Tour</h1>
+        <!-- <h1 style="background-color: green;text-align: center; font-size: 30px; color: white;"> Explore the World </h1> -->
+
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Destination</a></li>
+            <li><a href="#">Gallery</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="parent">
+    <div class="tour">
+        <img src="india.jpg">
+         <p>The Incredible India 2.0 campaign, launched by India's
+             Ministry of Tourism in 2017-18, is a strategic shift in
+              promoting tourism from generic to market-specific plans and themed 
+              content</p>
+        <img src="usa.jpg" >
+        <p>The United States of America is the world's third largest country in size and
+             nearly the third largest in terms of population</p>
+        <img src="switz.jpg" >
+        <p>Switzerland is renowned for its breathtaking Alpine scenery, world-class
+             chocolates and cheeses, and its long-standing policy of political neutrality </p>
+    </div>
+    <div class="tour">
+        <img src="world.jpg" >
+        <p>A "world tour" can refer to planning a trip to various
+             global destinations, typically organized by a travel agency,
+              or it can refer to a concert tour by a musical artist that visits multiple cities and countries around the world</p>
+        <img src="world1.jpg" >
+        <p> Global travel is the act of journeying across continents and countries for business, leisure, or education,
+             involving the exploration of diverse cultures and environments</p>
+    </div>
+    <div class="tour">
+         <img src="german.jpg" >
+         <p> automotive industry (BMW, Mercedes-Benz, Volkswagen), engineering, classical music
+         (Bach, Beethoven), philosophy and literature, traditional food and beer (schnitzel
+         , sausages, pretzels, beer), Christmas and Oktoberfest festivals</p>
+         <img src="austra.jpg"  >
+         <p> Australia is special for its unique, isolated ecosystems, including iconic
+             wildlife like kangaroos and koalas, and the world's largest coral reef, 
+             the Great Barrier Reef.</p>
+    </div>
+    </div>
+    <footer>
+        <h4> Follow my journey
+        @worldtourgmail.com</h4>
+
+    </footer>
+</body>
+</html>
